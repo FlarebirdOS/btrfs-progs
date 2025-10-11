@@ -1,6 +1,6 @@
 pkgname=btrfs-progs
-pkgver=6.16
-pkgrel=1
+pkgver=6.17
+pkgrel=2
 pkgdesc="Btrfs filesystem utilities"
 arch=('x86_64')
 url="https://btrfs.readthedocs.io"
@@ -27,7 +27,7 @@ makedepends=(
 source=(https://www.kernel.org/pub/linux/kernel/people/kdave/${pkgname}/${pkgname}-v${pkgver}.tar.xz
     btrfs-scrub@.service
     btrfs-scrub@.timer)
-sha256sums=(31a930f8737c2618a824ad4bd1fdd83f54103e0eaa15aaadc484ffae33466fc5
+sha256sums=(277d696c9d79713ff5afb53c7efebdcead2e6a6007789b1742ec411f4e4ca229
     eaa7af92d28bfa8940bb551560fd7be777f9f175292eaa72b5f6ef00fb240252
     9a0b6cc23f7bd97b83b6c38dd2b4e4373fead8bd3ccfb82a47c72971e9d6f8ad)
 
